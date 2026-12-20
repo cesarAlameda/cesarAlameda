@@ -15,7 +15,7 @@ Soy desarrollador backend junior. Mi trabajo actual está en C#, .NET e integrac
 
 - 🔌 **Integraciones con a3ERP**: conecto a3ERP con sistemas externos y sincronizo datos entre ellos con herramientas en C# y .NET, DLL propias y vistas SQL, con registro de logs y trazabilidad de lo que se mueve.
 - 🏢 **Soluciones empresariales a medida**: adapto el ERP a la forma de trabajar de cada empresa.
-- 
+
 ## 💻 Tech Stack
 
 **Software empresarial e integraciones**
